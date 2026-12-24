@@ -1,0 +1,6 @@
+{
+  "name": "מחלץ סרטוני יוטיוב מחסימת אתרוג",
+  "description": "תוסף וכלי מקוון לחילוץ סרטוני יוטיוב מדפי חסימה של אתרוג והורדת MP3 ו-MP4 דרך שרתי המרה חיצוניים.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

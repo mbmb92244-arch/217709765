@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mytube-proxy-portal
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/ext/ping
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TOKEN_KEY
+        generateValue: true
